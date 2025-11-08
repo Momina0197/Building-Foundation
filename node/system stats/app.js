@@ -28,3 +28,4 @@ function calculateCpu(oldCpu,newCpu){
     return ((used*100)/total).toFixed(2);
 }
 setInterval(memory,1000);
+// hello
